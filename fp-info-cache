@@ -1,4 +1,4 @@
-28092122394550719
+28093938016601165
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -62454,6 +62454,20 @@ FPC-SMD_F4B04U
 6
 6
 FriedSoul_connectors
+SHOU HAN TYPE-C 16PLC-H10.0
+
+
+0
+20
+17
+FriedSoul_connectors
+USB_A vertical
+
+
+0
+6
+5
+FriedSoul_connectors
 ffc-fpc_4pin_1mm
 Hirose FH12, FFC/FPC connector, FH12-6S-0.5SH, 6 Pins per row (https://www.hirose.com/product/en/products/FH12/FH12-24S-0.5SH(55)/), generated with kicad-footprint-generator
 connector Hirose FH12 horizontal
@@ -62573,13 +62587,6 @@ MSS23C02
 8
 8
 FriedSoul_switches
-MX switch + 2u stab plate cutout
-
-
-0
-0
-0
-FriedSoul_switches
 Mouse_encoder
 SW-TH_EC10EXXXXXXX footprint
 SW-TH_EC10EXXXXXXX footprint C160889
@@ -62599,13 +62606,6 @@ ec_sw_125_gap_4pin
 
 0
 8
-3
-FriedSoul_switches
-ec_sw_pad
- StepUp generated footprint
-
-0
-3
 3
 FriedSoul_switches
 ec_sw_pad_no_ring
@@ -62712,6 +62712,13 @@ DFN package size 1006 3 pins
 0
 2
 2
+FriesSoul_misc
+M3 slot no pad
+
+
+0
+0
+0
 FriesSoul_misc
 PAW3395
 https://www.pixart.com/products-detail/129/PAW3395DM-T6QU
