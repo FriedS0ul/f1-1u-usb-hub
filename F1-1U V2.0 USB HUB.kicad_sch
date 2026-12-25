@@ -3270,10 +3270,22 @@
 		(uuid "3f6e0bb2-c4c4-4fdb-930b-6070ec9df233")
 	)
 	(junction
+		(at 26.67 177.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4cda12e8-3965-4828-9eb5-b79d70e7ade5")
+	)
+	(junction
 		(at 25.4 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5c96ab86-18a4-4b6b-a6f8-fb06fcc142c4")
+	)
+	(junction
+		(at 24.13 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6fb9fb58-5cb5-4eb3-b511-6fec082f067e")
 	)
 	(junction
 		(at 35.56 182.88)
@@ -3292,6 +3304,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "95f863e0-b102-4c1c-a916-02c99b524059")
+	)
+	(junction
+		(at 129.54 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e536140-873c-41fa-9b5d-3c373bb9bf68")
 	)
 	(junction
 		(at 237.49 78.74)
@@ -3358,6 +3376,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c9a61555-b317-4125-8ecb-1058259ecd7d")
+	)
+	(junction
+		(at 24.13 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d8b178d5-9ada-48dc-8839-375aba715e27")
 	)
 	(junction
 		(at 49.53 181.61)
@@ -3567,6 +3591,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 109.22) (xy 129.54 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "115b86bd-9473-4ffe-91e7-029de679ab7b")
+	)
+	(wire
+		(pts
 			(xy 130.81 109.22) (xy 134.62 109.22)
 		)
 		(stroke
@@ -3624,6 +3658,16 @@
 			(type default)
 		)
 		(uuid "249d37ad-1288-4e0b-9a19-d772cd511b6c")
+	)
+	(wire
+		(pts
+			(xy 16.51 130.81) (xy 24.13 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bbc13c2-ba48-41de-b9e5-acd18d2a7600")
 	)
 	(wire
 		(pts
@@ -4097,6 +4141,16 @@
 	)
 	(wire
 		(pts
+			(xy 16.51 67.31) (xy 24.13 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "966bc59c-33f0-44ca-a636-de46b6c88121")
+	)
+	(wire
+		(pts
 			(xy 224.79 68.58) (xy 224.79 78.74)
 		)
 		(stroke
@@ -4425,6 +4479,16 @@
 		)
 		(uuid "dba39867-d737-4169-9630-daae39915ec4")
 	)
+	(wire
+		(pts
+			(xy 22.86 177.8) (xy 26.67 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbfc1e44-765b-4b17-b84f-e588eb894fbf")
+	)
 	(polyline
 		(pts
 			(xy 12.7 12.7) (xy 12.7 196.85)
@@ -4707,6 +4771,28 @@
 			)
 		)
 	)
+	(global_label "SHIELD_DS2"
+		(shape input)
+		(at 16.51 130.81 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "442de686-1005-470e-a440-9550d93c5ece")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 16.51 145.0437 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "5V_DS4"
 		(shape input)
 		(at 49.53 161.29 90)
@@ -4927,6 +5013,28 @@
 			)
 		)
 	)
+	(global_label "SHIELD_UP"
+		(shape input)
+		(at 121.92 109.22 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "72d5ce30-fabb-45fb-8f5c-7ae1d5146652")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.92 122.3652 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "PMU"
 		(shape input)
 		(at 222.25 99.06 180)
@@ -4971,6 +5079,28 @@
 			)
 		)
 	)
+	(global_label "SHIELD_DS3"
+		(shape input)
+		(at 22.86 177.8 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "853e5494-cce7-408d-97d6-7e4b8479255b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 22.86 192.0337 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "PDU"
 		(shape input)
 		(at 222.25 96.52 180)
@@ -4989,6 +5119,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "5V_DS3"
+		(shape input)
+		(at 127 162.56 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8f39f604-e27a-4737-89d1-caea68a21f1a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 127 152.6201 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -5143,6 +5295,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SHIELD_DS1"
+		(shape input)
+		(at 16.51 67.31 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c0ef8f46-ceca-4891-a98e-7a2d224b5aff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 16.51 81.5437 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -6200,7 +6374,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 25.4 69.85 0)
 			(effects
 				(font
@@ -8953,7 +9127,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 26.67 180.34 0)
 			(effects
 				(font
@@ -9336,7 +9510,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 130.81 111.76 0)
 			(effects
 				(font
