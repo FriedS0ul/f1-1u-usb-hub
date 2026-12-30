@@ -4737,7 +4737,7 @@
 	)
 	(global_label "DP3"
 		(shape input)
-		(at 39.37 166.37 0)
+		(at 127 167.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4747,7 +4747,7 @@
 		)
 		(uuid "5a784ff5-a070-4995-9cc5-471f4dce3b84")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 46.1047 166.37 0)
+			(at 133.7347 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5111,7 +5111,7 @@
 	)
 	(global_label "DM3"
 		(shape input)
-		(at 39.37 168.91 0)
+		(at 127 165.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5121,7 +5121,7 @@
 		)
 		(uuid "a4a35e05-8e09-4e1b-8252-5e347e456d84")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 46.2861 168.91 0)
+			(at 133.9161 165.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5199,7 +5199,7 @@
 	)
 	(global_label "DM4"
 		(shape input)
-		(at 127 165.1 0)
+		(at 39.37 168.91 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5209,7 +5209,7 @@
 		)
 		(uuid "c71cca7a-5243-4975-94f4-87b77a93aff0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 133.9161 165.1 0)
+			(at 46.2861 168.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5265,7 +5265,7 @@
 	)
 	(global_label "DP4"
 		(shape input)
-		(at 127 167.64 0)
+		(at 39.37 166.37 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5275,7 +5275,7 @@
 		)
 		(uuid "dad11dc4-77e6-4dd6-9853-6e6f97b34413")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 133.7347 167.64 0)
+			(at 46.1047 166.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
